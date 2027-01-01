@@ -1,0 +1,1 @@
+﻿// AgriAcademy teacher page logic.

@@ -1,0 +1,1 @@
+﻿// AgriAcademy guest page logic.
