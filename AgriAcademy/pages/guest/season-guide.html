@@ -1,17 +1,479 @@
-﻿<!doctype html>
+
+<!DOCTYPE html>
 <html lang="vi">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Season Guide | AgriAcademy</title>
-  <link rel="stylesheet" href="../../css/common.css">
-  <link rel="stylesheet" href="../../css/guest.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Hướng dẫn lịch mùa vụ và kế hoạch gieo trồng AgriAcademy">
+    <title>Hướng dẫn lịch mùa vụ - AgriAcademy</title>
+    <link rel="stylesheet" href="../../css/guest.css">
 </head>
 <body>
-  <main class="page-content">
-    <h1>Season Guide</h1>
-    <p>Nội dung đang được cập nhật.</p>
-  </main>
-  <script src="../../js/common.js"></script>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="container header-inner">
+
+            <a href="../../index.html" class="logo">
+                🌱 Agri<span class="logo-highlight">Academy</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                    aria-label="Mở menu" aria-expanded="false">☰</button>
+
+            <nav class="main-nav" id="mainNav">
+                <a href="../../index.html">Trang chủ</a>
+                <a href="about.html">Giới thiệu</a>
+                <a href="library.html">Thư viện cây trồng</a>
+                <a href="season-guide.html" class="active">Lịch mùa vụ</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="login.html" class="btn-login">Đăng nhập</a>
+                <a href="register.html" class="btn-primary">Đăng ký</a>
+            </div>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="season-hero">
+            <div class="container">
+                <span class="section-tag">🌾 KIẾN THỨC CANH TÁC</span>
+
+                <h1>
+                    Lập kế hoạch mùa vụ,
+                    <span>canh tác hiệu quả</span>
+                </h1>
+
+                <p>
+                    Tìm hiểu thời điểm gieo trồng, chăm sóc và thu hoạch
+                    các loại cây trồng theo từng giai đoạn trong năm.
+                </p>
+
+                <a href="#season-calendar" class="btn-primary">
+                    Khám phá lịch mùa vụ →
+                </a>
+            </div>
+        </section>
+
+        <!-- INTRODUCTION -->
+        <section class="season-intro">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-tag">TẠI SAO CẦN LỊCH MÙA VỤ?</span>
+                    <h2>Chủ động trong từng giai đoạn canh tác</h2>
+                    <p>
+                        Nắm bắt thời điểm sản xuất phù hợp giúp người
+                        trồng chủ động hơn trong việc lập kế hoạch.
+                    </p>
+                </div>
+
+                <div class="season-benefit-grid">
+
+                    <article class="season-benefit">
+                        <div class="feature-icon">🌱</div>
+                        <h3>Chọn thời điểm gieo trồng</h3>
+                        <p>
+                            Tham khảo thời gian gieo trồng phù hợp
+                            với từng loại cây.
+                        </p>
+                    </article>
+
+                    <article class="season-benefit">
+                        <div class="feature-icon">💧</div>
+                        <h3>Chủ động chăm sóc</h3>
+                        <p>
+                            Theo dõi các giai đoạn sinh trưởng
+                            và lên kế hoạch chăm sóc.
+                        </p>
+                    </article>
+
+                    <article class="season-benefit">
+                        <div class="feature-icon">🌾</div>
+                        <h3>Lên kế hoạch thu hoạch</h3>
+                        <p>
+                            Ước tính thời gian thu hoạch để
+                            chủ động trong sản xuất.
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SEASON CALENDAR -->
+        <section class="season-calendar-section" id="season-calendar">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-tag">TRA CỨU THEO THỜI GIAN</span>
+                    <h2>Lịch mùa vụ trong năm</h2>
+                    <p>
+                        Chọn tháng để xem các hoạt động nông nghiệp
+                        được gợi ý trong giai đoạn đó.
+                    </p>
+                </div>
+
+                <!-- FILTER -->
+                <div class="season-filter">
+
+                    <div class="season-filter-item">
+                        <label for="monthFilter">Chọn tháng</label>
+
+                        <select id="monthFilter">
+                            <option value="all">Tất cả các tháng</option>
+                            <option value="1">Tháng 1</option>
+                            <option value="2">Tháng 2</option>
+                            <option value="3">Tháng 3</option>
+                            <option value="4">Tháng 4</option>
+                            <option value="5">Tháng 5</option>
+                            <option value="6">Tháng 6</option>
+                            <option value="7">Tháng 7</option>
+                            <option value="8">Tháng 8</option>
+                            <option value="9">Tháng 9</option>
+                            <option value="10">Tháng 10</option>
+                            <option value="11">Tháng 11</option>
+                            <option value="12">Tháng 12</option>
+                        </select>
+                    </div>
+
+                    <div class="season-filter-item">
+                        <label for="activityFilter">Hoạt động</label>
+
+                        <select id="activityFilter">
+                            <option value="all">Tất cả hoạt động</option>
+                            <option value="planting">Gieo trồng</option>
+                            <option value="care">Chăm sóc</option>
+                            <option value="harvesting">Thu hoạch</option>
+                        </select>
+                    </div>
+
+                    <button id="resetSeasonFilter" class="reset-season-btn">
+                        Đặt lại
+                    </button>
+
+                </div>
+
+                <!-- RESULT -->
+                <div class="season-result">
+                    <h3 id="seasonResultTitle">Các hoạt động mùa vụ</h3>
+                    <span id="seasonResultCount">12 hoạt động</span>
+                </div>
+
+                <!-- ACTIVITIES -->
+                <div class="season-activity-grid" id="seasonActivityGrid">
+
+                    <article class="season-activity-card"
+                        data-month="1"
+                        data-type="planting">
+                        <div class="activity-top">
+                            <span class="activity-month">THÁNG 1</span>
+                            <span class="activity-type planting">Gieo trồng</span>
+                        </div>
+                        <div class="activity-icon">🌱</div>
+                        <h3>Gieo trồng lúa Đông Xuân</h3>
+                        <p>
+                            Tham khảo lịch gieo sạ phù hợp,
+                            chuẩn bị đất và giống trước khi xuống giống.
+                        </p>
+                        <div class="activity-crop">🌾 Cây trồng: Lúa</div>
+                    </article>
+
+                    <article class="season-activity-card"
+                        data-month="2"
+                        data-type="care">
+                        <div class="activity-top">
+                            <span class="activity-month">THÁNG 2</span>
+                            <span class="activity-type care">Chăm sóc</span>
+                        </div>
+                        <div class="activity-icon">💧</div>
+                        <h3>Chăm sóc lúa Đông Xuân</h3>
+                        <p>
+                            Theo dõi sinh trưởng, quản lý nước
+                            và bón phân theo nhu cầu của cây.
+                        </p>
+                        <div class="activity-crop">🌾 Cây trồng: Lúa</div>
+                    </article>
+
+                    <article class="season-activity-card"
+                        data-month="3"
+                        data-type="harvesting">
+                        <div class="activity-top">
+                            <span class="activity-month">THÁNG 3</span>
+                            <span class="activity-type harvesting">Thu hoạch</span>
+                        </div>
+                        <div class="activity-icon">🌾</div>
+                        <h3>Thu hoạch lúa sớm</h3>
+                        <p>
+                            Kiểm tra độ chín của hạt và chuẩn bị
+                            phương tiện thu hoạch phù hợp.
+                        </p>
+                        <div class="activity-crop">🌾 Cây trồng: Lúa</div>
+                    </article>
+
+                    <article class="season-activity-card"
+                        data-month="4"
+                        data-type="planting">
+                        <div class="activity-top">
+                            <span class="activity-month">THÁNG 4</span>
+                            <span class="activity-type planting">Gieo trồng</span>
+                        </div>
+                        <div class="activity-icon">🌽</div>
+                        <h3>Trồng ngô vụ mới</h3>
+                        <p>
+                            Chuẩn bị đất, lựa chọn giống và
+                            bố trí mật độ gieo trồng thích hợp.
+                        </p>
+                        <div class="activity-crop">🌽 Cây trồng: Ngô</div>
+                    </article>
+
+                    <article class="season-activity-card"
+                        data-month="5"
+                        data-type="care">
+                        <div class="activity-top">
+                            <span class="activity-month">THÁNG 5</span>
+                            <span class="activity-type care">Chăm sóc</span>
+                        </div>
+                        <div class="activity-icon">🌿</div>
+                        <h3>Chăm sóc rau màu</h3>
+                        <p>
+                            Theo dõi độ ẩm đất, làm cỏ,
+                            bón phân và kiểm tra sâu bệnh.
+                        </p>
+                        <div class="activity-crop">🥬 Cây trồng: Rau màu</div>
+                    </article>
+
+                    <article class="season-activity-card"
+                        data-month="6"
+                        data-type="planting">
+                        <div class="activity-top">
+                            <span class="activity-month">THÁNG 6</span>
+                            <span class="activity-type planting">Gieo trồng</span>
+                        </div>
+                        <div class="activity-icon">🌾</div>
+                        <h3>Chuẩn bị vụ Hè Thu</h3>
+                        <p>
+                            Chuẩn bị đất, nguồn nước và giống
+                            cho kế hoạch sản xuất vụ Hè Thu.
+                        </p>
+                        <div class="activity-crop">🌾 Cây trồng: Lúa</div>
+                    </article>
+
+                    <article class="season-activity-card"
+                        data-month="7"
+                        data-type="care">
+                        <div class="activity-top">
+                            <span class="activity-month">THÁNG 7</span>
+                            <span class="activity-type care">Chăm sóc</span>
+                        </div>
+                        <div class="activity-icon">☀️</div>
+                        <h3>Quản lý nước và dinh dưỡng</h3>
+                        <p>
+                            Theo dõi thời tiết, điều chỉnh tưới
+                            tiêu và dinh dưỡng cho cây trồng.
+                        </p>
+                        <div class="activity-crop">🌱 Cây trồng: Cây ngắn ngày</div>
+                    </article>
+
+                    <article class="season-activity-card"
+                        data-month="8"
+                        data-type="harvesting">
+                        <div class="activity-top">
+                            <span class="activity-month">THÁNG 8</span>
+                            <span class="activity-type harvesting">Thu hoạch</span>
+                        </div>
+                        <div class="activity-icon">🍅</div>
+                        <h3>Thu hoạch rau màu</h3>
+                        <p>
+                            Thu hoạch đúng độ trưởng thành,
+                            phân loại và bảo quản sản phẩm.
+                        </p>
+                        <div class="activity-crop">🥬 Cây trồng: Rau màu</div>
+                    </article>
+
+                    <article class="season-activity-card"
+                        data-month="9"
+                        data-type="planting">
+                        <div class="activity-top">
+                            <span class="activity-month">THÁNG 9</span>
+                            <span class="activity-type planting">Gieo trồng</span>
+                        </div>
+                        <div class="activity-icon">🌱</div>
+                        <h3>Gieo trồng rau vụ Đông</h3>
+                        <p>
+                            Lựa chọn giống rau phù hợp
+                            với điều kiện khí hậu và thổ nhưỡng.
+                        </p>
+                        <div class="activity-crop">🥬 Cây trồng: Rau vụ Đông</div>
+                    </article>
+
+                    <article class="season-activity-card"
+                        data-month="10"
+                        data-type="care">
+                        <div class="activity-top">
+                            <span class="activity-month">THÁNG 10</span>
+                            <span class="activity-type care">Chăm sóc</span>
+                        </div>
+                        <div class="activity-icon">🌿</div>
+                        <h3>Chăm sóc cây vụ Đông</h3>
+                        <p>
+                            Kiểm tra sâu bệnh, làm cỏ
+                            và bổ sung dinh dưỡng phù hợp.
+                        </p>
+                        <div class="activity-crop">🥬 Cây trồng: Rau vụ Đông</div>
+                    </article>
+
+                    <article class="season-activity-card"
+                        data-month="11"
+                        data-type="harvesting">
+                        <div class="activity-top">
+                            <span class="activity-month">THÁNG 11</span>
+                            <span class="activity-type harvesting">Thu hoạch</span>
+                        </div>
+                        <div class="activity-icon">🥬</div>
+                        <h3>Thu hoạch rau vụ Đông</h3>
+                        <p>
+                            Thu hoạch theo độ trưởng thành,
+                            sơ chế và bảo quản sản phẩm.
+                        </p>
+                        <div class="activity-crop">🥬 Cây trồng: Rau vụ Đông</div>
+                    </article>
+
+                    <article class="season-activity-card"
+                        data-month="12"
+                        data-type="care">
+                        <div class="activity-top">
+                            <span class="activity-month">THÁNG 12</span>
+                            <span class="activity-type care">Chăm sóc</span>
+                        </div>
+                        <div class="activity-icon">🌳</div>
+                        <h3>Chăm sóc cây lâu năm</h3>
+                        <p>
+                            Kiểm tra vườn cây, vệ sinh đồng ruộng
+                            và chuẩn bị kế hoạch sản xuất năm mới.
+                        </p>
+                        <div class="activity-crop">🌳 Cây trồng: Cây lâu năm</div>
+                    </article>
+
+                </div>
+
+                <div class="season-empty" id="seasonEmpty" hidden>
+                    <div>📅</div>
+                    <h3>Không tìm thấy hoạt động</h3>
+                    <p>Hãy chọn tháng hoặc loại hoạt động khác.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- NOTES -->
+        <section class="season-notes">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-tag">LƯU Ý KHI CANH TÁC</span>
+                    <h2>Những điều cần quan tâm</h2>
+                </div>
+
+                <div class="season-note-grid">
+
+                    <article class="season-note-card">
+                        <span>🌦️</span>
+                        <h3>Theo dõi thời tiết</h3>
+                        <p>
+                            Cập nhật tình hình mưa, nắng và nhiệt độ
+                            để điều chỉnh kế hoạch canh tác.
+                        </p>
+                    </article>
+
+                    <article class="season-note-card">
+                        <span>🌱</span>
+                        <h3>Lựa chọn giống phù hợp</h3>
+                        <p>
+                            Cân nhắc đặc điểm giống cây,
+                            thổ nhưỡng và điều kiện khí hậu.
+                        </p>
+                    </article>
+
+                    <article class="season-note-card">
+                        <span>🔬</span>
+                        <h3>Kiểm tra sâu bệnh</h3>
+                        <p>
+                            Thường xuyên kiểm tra cây trồng
+                            để phát hiện sớm dấu hiệu bất thường.
+                        </p>
+                    </article>
+
+                </div>
+
+                <p class="season-disclaimer">
+                    Lưu ý: Lịch trên mang tính tham khảo và khái quát.
+                    Thời vụ thực tế cần điều chỉnh theo vùng miền,
+                    giống cây, điều kiện thời tiết và hướng dẫn kỹ thuật địa phương.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="cta-section">
+            <div class="container cta-content">
+                <div>
+                    <h2>Muốn quản lý mùa vụ của riêng bạn?</h2>
+                    <p>
+                        Đăng ký tài khoản để trải nghiệm các công cụ
+                        hỗ trợ học tập và lập kế hoạch canh tác.
+                    </p>
+                </div>
+
+                <a href="register.html" class="btn-cta">
+                    Đăng ký ngay →
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container footer-content">
+
+            <div class="footer-brand">
+                <a href="../../index.html" class="logo">
+                    🌱 Agri<span class="logo-highlight">Academy</span>
+                </a>
+                <p>
+                    Nền tảng hỗ trợ giảng dạy và học tập môn Nông nghiệp.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Khám phá</h3>
+                <a href="../../index.html">Trang chủ</a>
+                <a href="about.html">Giới thiệu</a>
+                <a href="library.html">Thư viện cây trồng</a>
+                <a href="season-guide.html">Lịch mùa vụ</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>Tài khoản</h3>
+                <a href="login.html">Đăng nhập</a>
+                <a href="register.html">Đăng ký</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© <span id="currentYear"></span> AgriAcademy. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../../js/guest/home.js"></script>
+    <script src="../../js/guest/season-guide.js"></script>
+
 </body>
 </html>
