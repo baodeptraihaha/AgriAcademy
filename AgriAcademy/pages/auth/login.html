@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng nhập - AgriAcademy</title>
+    <link rel="stylesheet" href="../../css/guest.css">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="container header-inner">
+
+        <a href="../../index.html" class="logo">
+            🌱 Agri<span class="logo-highlight">Academy</span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Mở menu" aria-expanded="false">☰</button>
+
+        <nav class="main-nav" id="mainNav">
+            <a href="../../index.html">Trang chủ</a>
+            <a href="about.html">Giới thiệu</a>
+            <a href="library.html">Thư viện cây trồng</a>
+            <a href="season-guide.html">Lịch mùa vụ</a>
+        </nav>
+
+        <div class="header-actions">
+            <a href="login.html" class="btn-login active">Đăng nhập</a>
+            <a href="register.html" class="btn-primary">Đăng ký</a>
+        </div>
+
+    </div>
+</header>
+
+<main class="auth-section">
+
+    <div class="auth-container">
+
+        <div class="auth-intro">
+            <span class="section-tag">CHÀO MỪNG TRỞ LẠI</span>
+
+            <h1>
+                Tiếp tục hành trình
+                <span>khám phá nông nghiệp</span>
+            </h1>
+
+            <p>
+                Đăng nhập để tiếp tục học tập, khám phá kiến thức
+                và sử dụng các công cụ hỗ trợ của AgriAcademy.
+            </p>
+
+            <div class="auth-benefits">
+                <div>🌱 Khám phá kiến thức nông nghiệp</div>
+                <div>📚 Tiếp cận học liệu trực quan</div>
+                <div>📅 Theo dõi kế hoạch học tập</div>
+            </div>
+        </div>
+
+        <div class="auth-card">
+
+            <div class="auth-card-heading">
+                <h2>Đăng nhập</h2>
+                <p>Nhập thông tin tài khoản của bạn</p>
+            </div>
+
+            <form id="loginForm">
+
+                <div class="form-group">
+                    <label for="loginEmail">Địa chỉ email</label>
+                    <input
+                        type="email"
+                        id="loginEmail"
+                        placeholder="example@gmail.com"
+                        autocomplete="email"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="loginPassword">Mật khẩu</label>
+
+                    <div class="password-wrapper">
+                        <input
+                            type="password"
+                            id="loginPassword"
+                            placeholder="Nhập mật khẩu"
+                            autocomplete="current-password"
+                            required
+                        >
+
+                        <button type="button"
+                                class="toggle-password"
+                                data-target="loginPassword">
+                            Hiện
+                        </button>
+
+                    </div>
+                </div>
+
+                <div class="auth-options">
+                    <label class="remember-option">
+                        <input type="checkbox" id="rememberMe">
+                        <span>Ghi nhớ đăng nhập</span>
+                    </label>
+
+                    <a href="#" id="forgotPassword">Quên mật khẩu?</a>
+                </div>
+
+                <p class="form-message" id="loginMessage"
+                   aria-live="polite"></p>
+
+                <button type="submit" class="auth-submit">
+                    Đăng nhập →
+                </button>
+
+            </form>
+
+            <div class="auth-switch">
+                Chưa có tài khoản?
+                <a href="register.html">Đăng ký ngay</a>
+            </div>
+
+        </div>
+
+    </div>
+
+</main>
+
+<footer class="site-footer">
+    <div class="footer-bottom">
+        <p>© <span id="currentYear"></span> AgriAcademy. All rights reserved.</p>
+    </div>
+</footer>
+
+<script src="../../js/guest/home.js"></script>
+<script src="../../js/auth.js"></script>
+
+</body>
+</html>
