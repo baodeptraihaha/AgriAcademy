@@ -1,17 +1,377 @@
-﻿<!doctype html>
+
+<!DOCTYPE html>
 <html lang="vi">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Library | AgriAcademy</title>
-  <link rel="stylesheet" href="../../css/common.css">
-  <link rel="stylesheet" href="../../css/guest.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Thư viện kiến thức cây trồng AgriAcademy">
+    <title>Thư viện cây trồng - AgriAcademy</title>
+    <link rel="stylesheet" href="../../css/guest.css">
 </head>
 <body>
-  <main class="page-content">
-    <h1>Library</h1>
-    <p>Nội dung đang được cập nhật.</p>
-  </main>
-  <script src="../../js/common.js"></script>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="container header-inner">
+
+            <a href="../../index.html" class="logo">
+                🌱 Agri<span class="logo-highlight">Academy</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                    aria-label="Mở menu" aria-expanded="false">☰</button>
+
+            <nav class="main-nav" id="mainNav">
+                <a href="../../index.html">Trang chủ</a>
+                <a href="about.html">Giới thiệu</a>
+                <a href="library.html" class="active">Thư viện cây trồng</a>
+                <a href="season-guide.html">Lịch mùa vụ</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="login.html" class="btn-login">Đăng nhập</a>
+                <a href="register.html" class="btn-primary">Đăng ký</a>
+            </div>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- BANNER -->
+        <section class="library-hero">
+            <div class="container">
+                <span class="section-tag">🌿 KHO TÀNG KIẾN THỨC NÔNG NGHIỆP</span>
+
+                <h1>Khám phá thế giới <span>cây trồng</span></h1>
+
+                <p>
+                    Tra cứu thông tin, đặc điểm sinh trưởng và kỹ thuật
+                    chăm sóc các loại cây trồng phổ biến.
+                </p>
+            </div>
+        </section>
+
+        <!-- LIBRARY -->
+        <section class="library-section">
+            <div class="container">
+
+                <div class="library-heading">
+                    <div>
+                        <span class="section-tag">THƯ VIỆN NÔNG NGHIỆP</span>
+                        <h2>Danh mục cây trồng</h2>
+                        <p>Khám phá và tìm hiểu các loại cây trồng.</p>
+                    </div>
+                </div>
+
+                <!-- SEARCH AND FILTER -->
+                <div class="library-toolbar">
+
+                    <div class="library-search">
+                        <span>🔍</span>
+                        <input
+                            type="text"
+                            id="searchInput"
+                            placeholder="Tìm kiếm tên cây trồng..."
+                        >
+                    </div>
+
+                    <select id="categoryFilter" aria-label="Lọc loại cây trồng">
+                        <option value="all">Tất cả loại cây</option>
+                        <option value="grain">Cây lương thực</option>
+                        <option value="vegetable">Rau củ</option>
+                        <option value="fruit">Cây ăn quả</option>
+                        <option value="industrial">Cây công nghiệp</option>
+                    </select>
+
+                </div>
+
+                <!-- RESULT -->
+                <div class="library-result">
+                    <p>
+                        Tìm thấy <strong id="resultCount">8</strong> loại cây trồng
+                    </p>
+                    <button id="resetFilter" class="reset-btn">
+                        Đặt lại bộ lọc
+                    </button>
+                </div>
+
+                <!-- CROP LIST -->
+                <div class="crop-grid" id="cropGrid">
+
+                    <!-- LUA -->
+                    <article class="crop-card"
+                        data-name="Lúa"
+                        data-category="grain"
+                        data-description="Lúa là cây lương thực quan trọng, được trồng phổ biến ở Việt Nam."
+                        data-season="Vụ Đông Xuân, Hè Thu, Mùa"
+                        data-environment="Đất phù sa, đất giữ nước tốt; cần nguồn nước phù hợp."
+                        data-care="Quản lý nước, bón phân cân đối và theo dõi sâu bệnh.">
+
+                        <div class="crop-image">
+                            <img src="https://images.unsplash.com/photo-1536304993881-ff6e9eefa2a6?w=600"
+                                alt="Cánh đồng lúa">
+                            <span class="crop-label">Cây lương thực</span>
+                        </div>
+
+                        <div class="crop-info">
+                            <h3>Lúa</h3>
+                            <p>Cây lương thực chủ lực, cung cấp nguồn lương thực thiết yếu.</p>
+                            <div class="crop-meta">🌾 Nhóm: Ngũ cốc</div>
+                            <button class="crop-detail-btn">Xem chi tiết →</button>
+                        </div>
+                    </article>
+
+                    <!-- NGO -->
+                    <article class="crop-card"
+                        data-name="Ngô"
+                        data-category="grain"
+                        data-description="Ngô là cây lương thực và cây thức ăn chăn nuôi có giá trị kinh tế."
+                        data-season="Tùy vùng và điều kiện khí hậu"
+                        data-environment="Đất tơi xốp, thoát nước tốt, đủ ánh sáng."
+                        data-care="Gieo trồng đúng mật độ, bón phân hợp lý và làm cỏ.">
+
+                        <div class="crop-image">
+                            <img src="https://images.unsplash.com/photo-1551754655-cd27e38d2076?w=600"
+                                alt="Cây ngô">
+                            <span class="crop-label">Cây lương thực</span>
+                        </div>
+
+                        <div class="crop-info">
+                            <h3>Ngô</h3>
+                            <p>Cây trồng phổ biến, được sử dụng làm thực phẩm và thức ăn chăn nuôi.</p>
+                            <div class="crop-meta">🌽 Nhóm: Ngũ cốc</div>
+                            <button class="crop-detail-btn">Xem chi tiết →</button>
+                        </div>
+                    </article>
+
+                    <!-- CA CHUA -->
+                    <article class="crop-card"
+                        data-name="Cà chua"
+                        data-category="vegetable"
+                        data-description="Cà chua là cây rau ăn quả giàu vitamin và được sử dụng rộng rãi trong chế biến thực phẩm."
+                        data-season="Có thể trồng nhiều vụ tùy điều kiện khí hậu."
+                        data-environment="Đất giàu dinh dưỡng, thoát nước tốt, đủ ánh sáng."
+                        data-care="Làm giàn, tưới nước hợp lý và theo dõi bệnh héo, đốm lá.">
+
+                        <div class="crop-image">
+                            <img src="https://images.unsplash.com/photo-1546094096-0df4bcaaa337?w=600"
+                                alt="Cà chua">
+                            <span class="crop-label">Rau củ</span>
+                        </div>
+
+                        <div class="crop-info">
+                            <h3>Cà chua</h3>
+                            <p>Rau ăn quả giàu vitamin, được sử dụng trong nhiều món ăn.</p>
+                            <div class="crop-meta">🍅 Nhóm: Rau ăn quả</div>
+                            <button class="crop-detail-btn">Xem chi tiết →</button>
+                        </div>
+                    </article>
+
+                    <!-- RAU MUONG -->
+                    <article class="crop-card"
+                        data-name="Rau muống"
+                        data-category="vegetable"
+                        data-description="Rau muống là loại rau phổ biến, sinh trưởng nhanh và có thể trồng trên cạn hoặc dưới nước."
+                        data-season="Có thể trồng quanh năm khi điều kiện phù hợp."
+                        data-environment="Đất ẩm, giàu dinh dưỡng và có nguồn nước sạch."
+                        data-care="Duy trì độ ẩm, thu hoạch đúng thời điểm và đảm bảo vệ sinh nguồn nước.">
+
+                        <div class="crop-image">
+                            <img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=600"
+                                alt="Rau xanh">
+                            <span class="crop-label">Rau củ</span>
+                        </div>
+
+                        <div class="crop-info">
+                            <h3>Rau muống</h3>
+                            <p>Loại rau ăn lá quen thuộc, dễ trồng và phát triển nhanh.</p>
+                            <div class="crop-meta">🥬 Nhóm: Rau ăn lá</div>
+                            <button class="crop-detail-btn">Xem chi tiết →</button>
+                        </div>
+                    </article>
+
+                    <!-- XOAI -->
+                    <article class="crop-card"
+                        data-name="Xoài"
+                        data-category="fruit"
+                        data-description="Xoài là cây ăn quả nhiệt đới có giá trị dinh dưỡng và kinh tế."
+                        data-season="Thời gian ra hoa và thu hoạch tùy giống và vùng trồng."
+                        data-environment="Khí hậu ấm, đất thoát nước tốt, nhiều ánh sáng."
+                        data-care="Tỉa cành, bón phân cân đối và quản lý sâu bệnh.">
+
+                        <div class="crop-image">
+                            <img src="https://images.unsplash.com/photo-1553279768-865429fa0078?w=600"
+                                alt="Quả xoài">
+                            <span class="crop-label">Cây ăn quả</span>
+                        </div>
+
+                        <div class="crop-info">
+                            <h3>Xoài</h3>
+                            <p>Cây ăn quả nhiệt đới, được trồng rộng rãi tại Việt Nam.</p>
+                            <div class="crop-meta">🥭 Nhóm: Cây ăn quả</div>
+                            <button class="crop-detail-btn">Xem chi tiết →</button>
+                        </div>
+                    </article>
+
+                    <!-- CHUOI -->
+                    <article class="crop-card"
+                        data-name="Chuối"
+                        data-category="fruit"
+                        data-description="Chuối là cây ăn quả nhiệt đới, có thể sử dụng làm thực phẩm tươi và chế biến."
+                        data-season="Có thể trồng nhiều thời điểm trong năm tùy vùng."
+                        data-environment="Đất tơi xốp, đủ ẩm, giàu hữu cơ."
+                        data-care="Tưới nước, loại bỏ chồi không cần thiết và chống đổ khi cần.">
+
+                        <div class="crop-image">
+                            <img src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=600"
+                                alt="Buồng chuối">
+                            <span class="crop-label">Cây ăn quả</span>
+                        </div>
+
+                        <div class="crop-info">
+                            <h3>Chuối</h3>
+                            <p>Cây ăn quả nhiệt đới có giá trị dinh dưỡng và kinh tế.</p>
+                            <div class="crop-meta">🍌 Nhóm: Cây ăn quả</div>
+                            <button class="crop-detail-btn">Xem chi tiết →</button>
+                        </div>
+                    </article>
+
+                    <!-- CA PHE -->
+                    <article class="crop-card"
+                        data-name="Cà phê"
+                        data-category="industrial"
+                        data-description="Cà phê là cây công nghiệp lâu năm, có vai trò quan trọng trong sản xuất và xuất khẩu."
+                        data-season="Thời vụ trồng phụ thuộc vùng sản xuất và nguồn nước."
+                        data-environment="Đất bazan hoặc đất có khả năng thoát nước tốt."
+                        data-care="Tưới nước hợp lý, tỉa cành, bón phân và quản lý sâu bệnh.">
+
+                        <div class="crop-image">
+                            <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=600"
+                                alt="Hạt cà phê">
+                            <span class="crop-label">Cây công nghiệp</span>
+                        </div>
+
+                        <div class="crop-info">
+                            <h3>Cà phê</h3>
+                            <p>Cây công nghiệp có giá trị xuất khẩu lớn tại Việt Nam.</p>
+                            <div class="crop-meta">☕ Nhóm: Cây công nghiệp</div>
+                            <button class="crop-detail-btn">Xem chi tiết →</button>
+                        </div>
+                    </article>
+
+                    <!-- HO TIEU -->
+                    <article class="crop-card"
+                        data-name="Hồ tiêu"
+                        data-category="industrial"
+                        data-description="Hồ tiêu là cây công nghiệp lâu năm, được trồng để thu hoạch quả làm gia vị."
+                        data-season="Thời vụ trồng tùy vùng và điều kiện thời tiết."
+                        data-environment="Đất thoát nước tốt, khí hậu phù hợp và có trụ leo."
+                        data-care="Tạo hình, buộc dây, giữ ẩm và quản lý bệnh chết nhanh, chết chậm.">
+
+                        <div class="crop-image">
+                            <img src="https://images.unsplash.com/photo-1599909533730-f9d5e9e7d5d7?w=600"
+                                alt="Hồ tiêu">
+                            <span class="crop-label">Cây công nghiệp</span>
+                        </div>
+
+                        <div class="crop-info">
+                            <h3>Hồ tiêu</h3>
+                            <p>Cây gia vị có giá trị kinh tế, được trồng ở nhiều vùng.</p>
+                            <div class="crop-meta">🌿 Nhóm: Cây công nghiệp</div>
+                            <button class="crop-detail-btn">Xem chi tiết →</button>
+                        </div>
+                    </article>
+
+                </div>
+
+                <div class="library-empty" id="emptyMessage" hidden>
+                    <div>🔎</div>
+                    <h3>Không tìm thấy cây trồng</h3>
+                    <p>Hãy thử từ khóa khác hoặc thay đổi bộ lọc.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="cta-section">
+            <div class="container cta-content">
+                <div>
+                    <h2>Tiếp tục khám phá kiến thức nông nghiệp!</h2>
+                    <p>Học tập và tìm hiểu thêm về các kỹ thuật canh tác.</p>
+                </div>
+                <a href="register.html" class="btn-cta">Tham gia ngay →</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- DETAIL MODAL -->
+    <div class="crop-modal" id="cropModal" hidden>
+        <div class="crop-modal-content"
+             role="dialog" aria-modal="true"
+             aria-labelledby="modalTitle">
+
+            <button class="modal-close" id="closeModal"
+                    aria-label="Đóng">×</button>
+
+            <span class="section-tag">THÔNG TIN CÂY TRỒNG</span>
+            <h2 id="modalTitle"></h2>
+            <p id="modalDescription"></p>
+
+            <div class="modal-info-item">
+                <strong>📅 Thời vụ:</strong>
+                <p id="modalSeason"></p>
+            </div>
+
+            <div class="modal-info-item">
+                <strong>🌱 Điều kiện sinh trưởng:</strong>
+                <p id="modalEnvironment"></p>
+            </div>
+
+            <div class="modal-info-item">
+                <strong>💧 Kỹ thuật chăm sóc:</strong>
+                <p id="modalCare"></p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container footer-content">
+
+            <div class="footer-brand">
+                <a href="../../index.html" class="logo">
+                    🌱 Agri<span class="logo-highlight">Academy</span>
+                </a>
+                <p>Nền tảng hỗ trợ giảng dạy và học tập môn Nông nghiệp.</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Khám phá</h3>
+                <a href="../../index.html">Trang chủ</a>
+                <a href="about.html">Giới thiệu</a>
+                <a href="library.html">Thư viện cây trồng</a>
+                <a href="season-guide.html">Lịch mùa vụ</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>Tài khoản</h3>
+                <a href="login.html">Đăng nhập</a>
+                <a href="register.html">Đăng ký</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© <span id="currentYear"></span> AgriAcademy. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../../js/guest/home.js"></script>
+    <script src="../../js/guest/library.js"></script>
+
 </body>
 </html>
