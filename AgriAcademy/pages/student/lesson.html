@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgriAcademy - Bài học</title>
+    <link rel="stylesheet" href="../../css/student.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="home.html" class="logo">🌱 Agri<span>Academy</span></a>
+        <ul class="nav-links">
+            <li><a href="home.html">Trang chủ</a></li>
+            <li><a href="courses.html">Khóa học</a></li>
+            <li><a href="progress.html">Tiến độ</a></li>
+            <li><a href="quiz.html">Kiểm tra</a></li>
+        </ul>
+        <div class="nav-actions">
+            <a href="../auth/login.html" id="logoutBtn" class="btn btn-outline">Đăng xuất</a>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="lesson-layout">
+            <div>
+                <div class="video-placeholder">
+                    <div style="font-size: 3rem; margin-bottom: 0.5rem;">▶️</div>
+                    <p id="lessonVideoTitle">Video bài giảng: Bài 1 - Nông nghiệp bền vững</p>
+                </div>
+                <div class="card">
+                    <div class="card-meta" id="lessonBadge">BÀI 1 / 3</div>
+                    <h1 id="lessonTitle" style="margin-bottom: 0.8rem;">Tổng quan về nông nghiệp bền vững và chọn giống</h1>
+                    <p id="lessonSummary">
+                        Nông nghiệp bền vững tập trung vào việc đáp ứng nhu cầu hiện tại mà không làm suy giảm tài nguyên đất, nước và hệ sinh thái cho tương lai. Việc chọn giống khỏe và luân canh hợp lý giúp giảm đáng kể sâu bệnh.
+                    </p>
+                    <div style="display: flex; gap: 1rem; margin-top: 1.5rem; flex-wrap: wrap;">
+                        <button type="button" id="completeLessonBtn" class="btn btn-primary">Đánh dấu hoàn thành</button>
+                        <button type="button" id="prevLessonBtn" class="btn btn-outline">← Bài trước</button>
+                        <button type="button" id="nextLessonBtn" class="btn btn-outline">Bài tiếp theo →</button>
+                        <a href="quiz.html" class="btn btn-outline">Sang bài kiểm tra →</a>
+                    </div>
+                </div>
+            </div>
+
+            <aside class="card">
+                <h3 style="margin-bottom: 1rem;">Danh sách bài giảng</h3>
+                <ul class="lesson-list" id="lessonList">
+                    <li class="lesson-item" data-lesson="lesson1">
+                        <button type="button" class="btn-text" data-select-lesson="lesson1" style="padding: 0; text-align: left; width: 100%; justify-content: flex-start;">
+                            <strong>Bài 1:</strong> Tổng quan &amp; chọn giống
+                        </button>
+                        <span class="lesson-status">○</span>
+                    </li>
+                    <li class="lesson-item" data-lesson="lesson2">
+                        <button type="button" class="btn-text" data-select-lesson="lesson2" style="padding: 0; text-align: left; width: 100%; justify-content: flex-start;">
+                            <strong>Bài 2:</strong> Đất &amp; nước mùa vụ
+                        </button>
+                        <span class="lesson-status">○</span>
+                    </li>
+                    <li class="lesson-item" data-lesson="lesson3">
+                        <button type="button" class="btn-text" data-select-lesson="lesson3" style="padding: 0; text-align: left; width: 100%; justify-content: flex-start;">
+                            <strong>Bài 3:</strong> IoT &amp; dịch hại
+                        </button>
+                        <span class="lesson-status">○</span>
+                    </li>
+                </ul>
+                <a href="progress.html" class="btn btn-outline" style="width: 100%; margin-top: 1.5rem;">Xem tiến độ của tôi</a>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="footer">© 2027 AgriAcademy - Nền tảng giáo dục nông nghiệp trực tuyến</footer>
+    <script src="../../js/common/auth.js"></script>
+    <script src="../../js/student/lesson.js"></script>
+</body>
+</html>
