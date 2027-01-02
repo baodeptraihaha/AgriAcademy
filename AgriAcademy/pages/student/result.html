@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgriAcademy - Kết quả kiểm tra</title>
+    <link rel="stylesheet" href="../../css/student.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="home.html" class="logo">🌱 Agri<span>Academy</span></a>
+        <ul class="nav-links">
+            <li><a href="home.html">Trang chủ</a></li>
+            <li><a href="courses.html">Khóa học</a></li>
+            <li><a href="progress.html">Tiến độ</a></li>
+            <li><a href="quiz.html">Kiểm tra</a></li>
+        </ul>
+        <div class="nav-actions">
+            <a href="../auth/login.html" id="logoutBtn" class="btn btn-outline">Đăng xuất</a>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="card result-box">
+            <div class="badge">KẾT QUẢ BÀI KIỂM TRA</div>
+            <h1>Chúc mừng bạn đã hoàn thành!</h1>
+            <div id="resultScore" class="score-circle">0/3</div>
+            <p id="resultMessage" style="margin-bottom: 2rem; color: var(--text-muted);"></p>
+            <div style="display: flex; gap: 1rem; justify-content: center;">
+                <a href="quiz.html" class="btn btn-outline">Làm lại bài</a>
+                <a href="progress.html" class="btn btn-primary">Xem tiến độ</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">© 2027 AgriAcademy - Nền tảng giáo dục nông nghiệp trực tuyến</footer>
+    <script src="../../js/common/auth.js"></script>
+    <script src="../../js/student/result.js"></script>
+</body>
+</html>
+```[cite: 3, 4, 5, 6]
