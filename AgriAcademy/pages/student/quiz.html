@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgriAcademy - Kiểm tra kiến thức</title>
+    <link rel="stylesheet" href="../../css/student.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="home.html" class="logo">🌱 Agri<span>Academy</span></a>
+        <ul class="nav-links">
+            <li><a href="home.html">Trang chủ</a></li>
+            <li><a href="courses.html">Khóa học</a></li>
+            <li><a href="progress.html">Tiến độ</a></li>
+            <li><a href="quiz.html">Kiểm tra</a></li>
+        </ul>
+        <div class="nav-actions">
+            <a href="../auth/login.html" id="logoutBtn" class="btn btn-outline">Đăng xuất</a>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="card quiz-box">
+            <div class="page-header">
+                <h1>Bài kiểm tra nhanh</h1>
+                <p>Chọn đáp án đúng nhất cho các câu hỏi dưới đây.</p>
+            </div>
+
+            <form id="quizForm">
+                            <div class="filter-bar" id="quizSetTabs" style="margin-bottom: 1.5rem;">
+                <button type="button" class="filter-btn active" data-quiz-set="quiz1">Bài 1: Nông nghiệp bền vững</button>
+                <button type="button" class="filter-btn" data-quiz-set="quiz2">Bài 2: Đất & Nước mùa vụ</button>
+                <button type="button" class="filter-btn" data-quiz-set="quiz3">Bài 3: IoT & Dịch hại</button>
+            </div>
+
+            <form id="quizForm">
+                <!-- BÀI 1 -->
+                <div class="quiz-set" data-quiz-set="quiz1">
+                    <div class="question-block">
+                        <h3>Câu 1: Mục tiêu chính của nông nghiệp bền vững là gì?</h3>
+                        <label class="option-label"><input type="radio" name="q1" value="a" required> Chỉ tối đa hóa năng suất trong ngắn hạn</label>
+                        <label class="option-label"><input type="radio" name="q1" value="b" required> Đảm bảo năng suất đồng thời bảo vệ đất, nước và môi trường</label>
+                        <label class="option-label"><input type="radio" name="q1" value="c" required> Sử dụng càng nhiều thuốc hóa học càng tốt</label>
+                    </div>
+
+                    <div class="question-block">
+                        <h3>Câu 2: Phân bón hữu cơ có tác dụng chính nào đối với đất?</h3>
+                        <label class="option-label"><input type="radio" name="q2" value="a" required> Cải thiện độ tơi xốp và hệ vi sinh vật đất</label>
+                        <label class="option-label"><input type="radio" name="q2" value="b" required> Làm đất chai cứng hơn</label>
+                        <label class="option-label"><input type="radio" name="q2" value="c" required> Tăng độ mặn cho đất</label>
+                    </div>
+
+                    <div class="question-block">
+                        <h3>Câu 3: Phương pháp IPM là viết tắt của cụm từ nào?</h3>
+                        <label class="option-label"><input type="radio" name="q3" value="a" required> Tưới tiêu tự động</label>
+                        <label class="option-label"><input type="radio" name="q3" value="b" required> Thu hoạch cơ giới</label>
+                        <label class="option-label"><input type="radio" name="q3" value="c" required> Quản lý dịch hại tổng hợp</label>
+                    </div>
+                </div>
+
+                <!-- BÀI 2 -->
+                <div class="quiz-set" data-quiz-set="quiz2" style="display: none;">
+                    <div class="question-block">
+                        <h3>Câu 1: Kỹ thuật tưới nhỏ giọt mang lại lợi ích nổi bật nào?</h3>
+                        <label class="option-label"><input type="radio" name="q2_1" value="a"> Tiết kiệm nước và đưa dinh dưỡng sát vùng rễ</label>
+                        <label class="option-label"><input type="radio" name="q2_1" value="b"> Làm ngập úng toàn bộ mặt ruộng</label>
+                        <label class="option-label"><input type="radio" name="q2_1" value="c"> Tăng rửa trôi đạm xuống tầng nước ngầm</label>
+                    </div>
+
+                    <div class="question-block">
+                        <h3>Câu 2: Luân canh cây họ đậu với cây lúa giúp ích gì cho đất?</h3>
+                        <label class="option-label"><input type="radio" name="q2_2" value="a"> Làm mất hoàn toàn chất hữu cơ</label>
+                        <label class="option-label"><input type="radio" name="q2_2" value="b"> Cố định đạm sinh học và cắt vòng đời sâu bệnh</label>
+                        <label class="option-label"><input type="radio" name="q2_2" value="c"> Tăng độ chua gắt của đất</label>
+                    </div>
+
+                    <div class="question-block">
+                        <h3>Câu 3: Thời điểm nào phù hợp để kiểm tra độ pH đất trước vụ?</h3>
+                        <label class="option-label"><input type="radio" name="q2_3" value="a"> Ngay sau khi gặt xong không cần xử lý</label>
+                        <label class="option-label"><input type="radio" name="q2_3" value="b"> Khi cây đang trổ bông rộ</label>
+                        <label class="option-label"><input type="radio" name="q2_3" value="c"> Trước khi làm đất và bón lót đầu vụ</label>
+                    </div>
+                </div>
+
+                <!-- BÀI 3 -->
+                <div class="quiz-set" data-quiz-set="quiz3" style="display: none;">
+                    <div class="question-block">
+                        <h3>Câu 1: Cảm biến độ ẩm đất trong nhà màng dùng để làm gì?</h3>
+                        <label class="option-label"><input type="radio" name="q3_1" value="a"> Đo lượng nước thực tế quanh rễ để kích hoạt tưới</label>
+                        <label class="option-label"><input type="radio" name="q3_1" value="b"> Thay thế hoàn toàn ánh sáng mặt trời</label>
+                        <label class="option-label"><input type="radio" name="q3_1" value="c"> Tự động thu hoạch nông sản</label>
+                    </div>
+
+                    <div class="question-block">
+                        <h3>Câu 2: Biện pháp sinh học trong quản lý dịch hại là gì?</h3>
+                        <label class="option-label"><input type="radio" name="q3_2" value="a"> Phun thuốc hóa học liều cao định kỳ</label>
+                        <label class="option-label"><input type="radio" name="q3_2" value="b"> Sử dụng thiên địch như bọ rùa, ong ký sinh</label>
+                        <label class="option-label"><input type="radio" name="q3_2" value="c"> Đốt rơm rạ bừa bãi quanh vườn</label>
+                    </div>
+
+                    <div class="question-block">
+                        <h3>Câu 3: Nhật ký canh tác số giúp ích gì cho đánh giá cuối vụ?</h3>
+                        <label class="option-label"><input type="radio" name="q3_3" value="a"> Không có giá trị tham khảo</label>
+                        <label class="option-label"><input type="radio" name="q3_3" value="b"> Chỉ dùng để trang trí báo cáo</label>
+                        <label class="option-label"><input type="radio" name="q3_3" value="c"> Truy xuất chi phí, vật tư và đối chiếu năng suất</label>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-primary">Nộp bài & Xem kết quả</button>
+            </form>
+        </div>
+    </main>
+
+    <footer class="footer">© 2027 AgriAcademy - Nền tảng giáo dục nông nghiệp trực tuyến</footer>
+    <script src="../../js/common/auth.js"></script>
+    <script src="../../js/student/quiz.js"></script>
+</body>
+</html>
