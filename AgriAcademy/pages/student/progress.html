@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgriAcademy - Tiến độ học tập</title>
+    <link rel="stylesheet" href="../../css/student.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="home.html" class="logo">🌱 Agri<span>Academy</span></a>
+        <ul class="nav-links">
+            <li><a href="home.html">Trang chủ</a></li>
+            <li><a href="courses.html">Khóa học</a></li>
+            <li><a href="progress.html">Tiến độ</a></li>
+            <li><a href="quiz.html">Kiểm tra</a></li>
+        </ul>
+        <div class="nav-actions">
+            <a href="../auth/login.html" id="logoutBtn" class="btn btn-outline">Đăng xuất</a>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="page-header">
+            <h1>Tiến độ học tập của bạn</h1>
+            <p>Theo dõi quá trình hoàn thành bài học và điểm kiểm tra.</p>
+        </div>
+
+        <div class="card" style="margin-bottom: 2rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+                <h3>Hoàn thành tổng thể</h3>
+                <strong id="overallProgressText" style="color: var(--primary); font-size: 1.2rem;">25%</strong>
+            </div>
+            <div class="progress-wrap">
+                <div id="overallProgressFill" class="progress-fill"></div>
+            </div>
+            <p id="savedQuizInfo" style="margin-top: 0.8rem; color: var(--text-muted);">Chưa có điểm kiểm tra nào được lưu.</p>
+        </div>
+
+        <div class="grid-3">
+            <div class="card">
+                <div class="card-meta">ĐANG HỌC</div>
+                <h3>Kỹ thuật trồng lúa bền vững</h3>
+                <p>Hãy hoàn thành Bài 1 và làm bài kiểm tra để nâng cao tiến độ.</p>
+                <a href="lesson.html" class="btn btn-primary">Tiếp tục học</a>
+            </div>
+            <div class="card">
+                <div class="card-meta">KIỂM TRA</div>
+                <h3>Bài trắc nghiệm cuối khóa</h3>
+                <p>Đánh giá nhanh kiến thức của bạn với 3 câu hỏi trọng tâm.</p>
+                <a href="quiz.html" class="btn btn-outline">Làm Quiz ngay</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">© 2027 AgriAcademy - Nền tảng giáo dục nông nghiệp trực tuyến</footer>
+    <script src="../../js/common/auth.js"></script>
+    <script src="../../js/student/progress.js"></script>
+</body>
+</html>
