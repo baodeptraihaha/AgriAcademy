@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgriAcademy - Chi tiết khóa học</title>
+    <link rel="stylesheet" href="../../css/student.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="home.html" class="logo">🌱 Agri<span>Academy</span></a>
+        <ul class="nav-links">
+            <li><a href="home.html">Trang chủ</a></li>
+            <li><a href="courses.html">Khóa học</a></li>
+            <li><a href="progress.html">Tiến độ</a></li>
+            <li><a href="quiz.html">Kiểm tra</a></li>
+        </ul>
+        <div class="nav-actions">
+            <a href="../auth/login.html" id="logoutBtn" class="btn btn-outline">Đăng xuất</a>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="card" style="margin-bottom: 2rem;">
+            <div class="card-meta">KHÓA HỌC TIÊU BIỂU</div>
+            <h1 style="margin-bottom: 0.8rem;">Kỹ thuật trồng lúa bền vững</h1>
+            <p style="margin-bottom: 1.5rem;">
+                Khóa học cung cấp kiến thức nền tảng và thực tiễn về quản lý mùa vụ, chọn giống, tưới tiêu tiết kiệm và phòng trừ sâu bệnh tổng hợp (IPM).
+            </p>
+            <div style="display: flex; gap: 1rem;">
+                <a href="lesson.html" class="btn btn-primary">Vào học bài 1</a>
+                <a href="quiz.html" class="btn btn-outline">Làm bài kiểm tra</a>
+            </div>
+        </div>
+
+        <h2 style="margin-bottom: 1rem;">Nội dung khóa học</h2>
+        <ul class="lesson-list">
+            <li class="lesson-item">
+                <span><strong>Bài 1:</strong> Tổng quan về nông nghiệp bền vững và chọn giống</span>
+                <a href="lesson.html" class="btn-text">Học ngay →</a>
+            </li>
+            <li class="lesson-item">
+                <span><strong>Bài 2:</strong> Kỹ thuật làm đất và quản lý nước mùa vụ</span>
+                <a href="lesson.html" class="btn-text">Học ngay →</a>
+            </li>
+            <li class="lesson-item">
+                <span><strong>Bài 3:</strong> Phòng trừ sâu bệnh tổng hợp và thu hoạch</span>
+                <a href="lesson.html" class="btn-text">Học ngay →</a>
+            </li>
+        </ul>
+    </main>
+
+    <footer class="footer">© 2027 AgriAcademy - Nền tảng giáo dục nông nghiệp trực tuyến</footer>
+    <script src="../../js/common/auth.js"></script>
+    <script src="../../js/student/course-detail.js"></script>
+</body>
+</html>
